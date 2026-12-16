@@ -1,0 +1,34 @@
+# Maven / Java build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+build/
+out/
+
+# IDE and local settings
+nbproject/private/
+nbactions.xml
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.local.properties
+*.key
+*.pem
+*.p12
+*.jks
+
+# Local logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
